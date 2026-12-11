@@ -4,7 +4,7 @@ A smooth and elegant image reveal animation built with HTML, CSS, and JavaScript
 
 ## 🌐 Live Demo
 
-[View Live Demo](YOUR_DEMO_URL)
+[View Live Demo](https://vahidbodaghi.github.io/yalda/)
 
 ## ✨ Features
 
